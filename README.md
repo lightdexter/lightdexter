@@ -1,4 +1,4 @@
-### Toluwani (Light Dexter)
+### Toluwani
 
 Chemistry student working towards training ML & AI models, data analysis, and data engineering in public.
 
